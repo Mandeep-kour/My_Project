@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stokent - Staking Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">S</div>
+                <div class="logo-text">
+                    <span class="logo-name">Stokent</span>
+                    <span class="logo-subtitle">Smart Staking Assets</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-item active">
+                    <span class="icon">📊</span>
+                    <span class="label">Dashboard</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">💰</span>
+                    <span class="label">Assets</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">🏢</span>
+                    <span class="label">Staking Providers</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">🧮</span>
+                    <span class="label">Staking Calculator</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">📡</span>
+                    <span class="label">Data API</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">💎</span>
+                    <span class="label">Liquid Staking</span>
+                    <span class="badge">NEW</span>
+                </div>
+                <div class="nav-item">
+                    <span class="icon">⚡</span>
+                    <span class="label">Active Staking</span>
+                    <span class="badge">3.2</span>
+                </div>
+            </nav>
+
+            <div class="asset-summary">
+                <div class="asset-item">
+                    <span class="asset-icon">Ξ</span>
+                    <div class="asset-info">
+                        <span class="asset-name">Asset Ethereum</span>
+                        <span class="asset-amount">Amount $7,699.00</span>
+                    </div>
+                </div>
+                <div class="asset-item">
+                    <span class="asset-icon">A</span>
+                    <div class="asset-info">
+                        <span class="asset-name">Asset Avalanche</span>
+                        <span class="asset-amount">Amount $1,340.00</span>
+                    </div>
+                </div>
+                <div class="asset-item">
+                    <span class="asset-icon">P</span>
+                    <div class="asset-info">
+                        <span class="asset-name">Asset Polygon(Matic)</span>
+                        <span class="asset-amount">Amount $380.00</span>
+                    </div>
+                </div>
+                <div class="asset-item">
+                    <span class="asset-icon">B</span>
+                    <div class="asset-info">
+                        <span class="asset-name">Asset Solana</span>
+                        <span class="asset-amount">Amount $980.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activate-super">
+                <div class="lightning-icon">⚡</div>
+                <span class="super-text">Activate Super</span>
+                <span class="super-subtitle">Unlock all features on Stokent</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <div class="tabs">
+                        <button class="tab active">Staking</button>
+                        <button class="tab">Stakecoin</button>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <div class="recommended">
+                        <span class="rec-label">Recommended coins for 24 hours:</span>
+                        <span class="rec-count">3 Assets</span>
+                    </div>
+                    <button class="deposit-btn">💳 Deposit</button>
+                    <input type="text" class="search-box" placeholder="Search">
+                    <button class="icon-btn">⚙️</button>
+                </div>
+            </header>
+
+            <!-- Main Grid -->
+            <div class="main-grid">
+                <!-- Left Section -->
+                <div class="left-section">
+                    <!-- Top Staking Assets -->
+                    <section class="section">
+                        <h2 class="section-title">Top Staking Assets</h2>
+                        <div class="assets-grid">
+                            <!-- Ethereum Card -->
+                            <div class="asset-card">
+                                <div class="card-header">
+                                    <div class="card-title">
+                                        <span class="card-icon">Ξ</span>
+                                        <span class="card-name">Ethereum (ETH)</span>
+                                    </div>
+                                    <button class="card-action">↗️</button>
+                                </div>
+                                <div class="card-stats">
+                                    <div class="stat">
+                                        <span class="stat-label">Reward Rate</span>
+                                        <span class="stat-value">13.62%</span>
+                                    </div>
+                                    <span class="divider">•</span>
+                                    <div class="stat">
+                                        <span class="stat-label">24h Change</span>
+                                        <span class="stat-value positive">6.20%</span>
+                                    </div>
+                                </div>
+                                <svg class="chart" viewBox="0 0 100 40">
+                                    <polyline points="0,35 10,30 20,32 30,25 40,28 50,20 60,22 70,15 80,18 90,10 100,5" 
+                                              fill="none" stroke="#5b6ef5" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+
+                            <!-- BNB Chain Card -->
+                            <div class="asset-card">
+                                <div class="card-header">
+                                    <div class="card-title">
+                                        <span class="card-icon">⬡</span>
+                                        <span class="card-name">BNB Chain</span>
+                                    </div>
+                                    <button class="card-action">↗️</button>
+                                </div>
+                                <div class="card-stats">
+                                    <div class="stat">
+                                        <span class="stat-label">Reward Rate</span>
+                                        <span class="stat-value">12.72%</span>
+                                    </div>
+                                    <span class="divider">•</span>
+                                    <div class="stat">
+                                        <span class="stat-label">24h Change</span>
+                                        <span class="stat-value positive">0.87%</span>
+                                    </div>
+                                </div>
+                                <svg class="chart" viewBox="0 0 100 40">
+                                    <polyline points="0,30 10,28 20,26 30,25 40,27 50,24 60,22 70,20 80,18 90,15 100,12" 
+                                              fill="none" stroke="#f0b90b" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+
+                            <!-- Polygon Card -->
+                            <div class="asset-card">
+                                <div class="card-header">
+                                    <div class="card-title">
+                                        <span class="card-icon">M</span>
+                                        <span class="card-name">Polygon (Matic)</span>
+                                    </div>
+                                    <button class="card-action">↗️</button>
+                                </div>
+                                <div class="card-stats">
+                                    <div class="stat">
+                                        <span class="stat-label">Reward Rate</span>
+                                        <span class="stat-value">6.29%</span>
+                                    </div>
+                                    <span class="divider">•</span>
+                                    <div class="stat">
+                                        <span class="stat-label">24h Change</span>
+                                        <span class="stat-value negative">-1.89%</span>
+                                    </div>
+                                </div>
+                                <svg class="chart" viewBox="0 0 100 40">
+                                    <polyline points="0,25 10,26 20,28 30,30 40,32 50,35 60,38 70,40 80,38 90,35 100,32" 
+                                              fill="none" stroke="#ef5a27" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Your Active Stakings -->
+                    <section class="section">
+                        <h2 class="section-title">Your active stakings</h2>
+                        <div class="staking-header">
+                            <div class="staking-title">
+                                <span class="alert-icon">⚠️</span>
+                                <span class="staking-name">Stake Avalanche (AVAX)</span>
+                                <button class="copy-btn">📋</button>
+                                <button class="view-btn">👁️</button>
+                            </div>
+                            <span class="time-label">Last Update - 45 minutes ago</span>
+                        </div>
+
+                        <div class="staking-content">
+                            <div class="balance-display">
+                                <span class="balance-label">Current Reward Balance</span>
+                                <div class="balance-amount">31.39686</div>
+                                <div class="balance-actions">
+                                    <button class="action-btn upgrade">Upgrade</button>
+                                    <button class="action-btn unstake">Unstake</button>
+                                </div>
+                            </div>
+
+                            <div class="stats-grid">
+                                <div class="stat-box">
+                                    <span class="stat-box-label">Momentum</span>
+                                    <span class="stat-box-title">Growth dynamics</span>
+                                    <div class="stat-box-value">-0.82%</div>
+                                    <div class="stat-box-period">24H</div>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-box-label">General</span>
+                                    <span class="stat-box-title">General overview</span>
+                                    <div class="stat-box-value">$41.99</div>
+                                    <div class="stat-box-subvalue">-1.09% ↓</div>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-box-label">Risk</span>
+                                    <span class="stat-box-title">Risk assessment</span>
+                                    <div class="stat-box-value">60.6%</div>
+                                    <div class="stat-box-period">24H</div>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-box-label">Reward</span>
+                                    <span class="stat-box-title">Expected profit</span>
+                                    <div class="stat-box-value">2.93%</div>
+                                    <div class="stat-box-subvalue">1.86% per year</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Section -->
+                <aside class="right-section">
+                    <!-- Liquid Staking Portfolio -->
+                    <section class="section liquid-section">
+                        <div class="section-header">
+                            <h2 class="section-title">Liquid Staking Portfolio</h2>
+                            <button class="new-badge">New</button>
+                        </div>
+                        <p class="portfolio-description">
+                            Stake crypto assets that you make smarter investments into Ethereum Liquid Staking
+                        </p>
+                        <button class="wallet-btn">🔗 Connect with Wallet</button>
+                        <button class="address-btn">🔐 Enter a Wallet Address</button>
+                    </section>
+
+                    <!-- Investment Period -->
+                    <section class="section investment-section">
+                        <h3 class="section-title">Investment Period</h3>
+                        <span class="period-label">Contribution Period (Months)</span>
+                        <div class="period-selector">
+                            <button class="period-btn">6 Month</button>
+                            <button class="period-btn active">4 Month</button>
+                        </div>
+                        <div class="slider-container">
+                            <input type="range" class="slider" min="0" max="100" value="40">
+                        </div>
+                    </section>
+
+                    <!-- Staking Info -->
+                    <section class="section info-section">
+                        <div class="info-item">
+                            <span class="info-label">Min Stake</span>
+                            <span class="info-value">0.1 ETH</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Lock Period</span>
+                            <span class="info-value">30 days</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Est. APY</span>
+                            <span class="info-value">8.5%</span>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
